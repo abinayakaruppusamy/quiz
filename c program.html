@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>c program</title>
+     <link rel="icon" href="./c program.webp"type="image/x-icon">
+</head>
+<body>
+     <center>
+        <h1>C PROGRAM</h1>
+    </center>
+    <form>
+        <fieldset>
+            <legend>1.who developed c progrm language</legend>
+            <input type="radio" name="q1"value="correct">dennis ritchie<br>
+            <input type="radio"name="q1">james gosling<br>
+            <input type="radio"name="q1" >bjarne stroustrup<br>
+            <input type="radio"name="q1">gudio van rossum<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>which symbol is used to end a statement in c</legend>
+            <input type="radio" name="q2">:<br>
+            <input type="radio"name="q2"value="correct">;<br>
+            <input type="radio"name="q2" >.<br>
+            <input type="radio"name="q2">,<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>which function is used to display output in c</legend>
+            <input type="radio" name="q3">input()<br>
+            <input type="radio"name="q3">output()<br>
+            <input type="radio"name="q3"value="correct" >printf()<br>
+            <input type="radio"name="q3">scanf()<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>4.which function is used to get input from the user</legend>
+            <input type="radio" name="q4">input()<br>
+            <input type="radio"name="q4">get()<br>
+            <input type="radio"name="q4"value="correct" >scanf()<br>
+            <input type="radio"name="q4">read()<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>5.which of the following is a valid data type in c</legend>
+            <input type="radio" name="q5"value="correct">int<br>
+            <input type="radio"name="q5">number<br>
+            <input type="radio"name="q5" >real<br>
+            <input type="radio"name="q5">string<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>6.what is the correct extension of a c program file</legend>
+            <input type="radio" name="q6">.cp<br>
+            <input type="radio"name="q6"value="correct">.c<br>
+            <input type="radio"name="q6" >.cpp<br>
+            <input type="radio"name="q6">.java<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>7.which keyword is used to declare a constant in c</legend>
+            <input type="radio" name="q7"constant><br>
+            <input type="radio"name="q7">final<br>
+            <input type="radio"name="q7" value="correct">const<br>
+            <input type="radio"name="q7">define<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>8.which operator is used for addition in c</legend>
+            <input type="radio" name="q8">*<br>
+            <input type="radio"name="q8">/<br>
+            <input type="radio"name="q8"value="correct" >+<br>
+            <input type="radio"name="q8">-<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>9.which loop is guaranteed to execute at least once</legend>
+            <input type="radio" name="q9">for<br>
+            <input type="radio"name="q9">while<br>
+            <input type="radio"name="q9" value="correct">do-while<br>
+            <input type="radio"name="q9">if<br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>10.what is the starting point of a c program</legend>
+            <input type="radio" name="q10">start()<br>
+            <input type="radio"name="q10"value="correct">main()<br>
+            <input type="radio"name="q10" >program()<br>
+            <input type="radio"name="q10">begin()<br>
+        </fieldset>
+        <br>
+    </form>
+     <center>
+            <button onclick="submitquestion()">submit</button>
+        </center>
+        <center>
+            <a href="c program.html">⬅️previous</a>
+        </center>
+        <script>
+            function submitquestion(){
+                let score=0;
+                totalquestion=10;
+                const q1=document.querySelector('input[name=q1]:checked');
+                const q2=document.querySelector('input[name=q2]:checked');
+                const q3=document.querySelector('input[name=q3]:checked');
+                const q4=document.querySelector('input[name=q4]:checked');
+                const q5=document.querySelector('input[name=q5]:checked');
+                const q6=document.querySelector('input[name=q6]:checked');
+                const q7=document.querySelector('input[name=q7]:checked');
+                const q8=document.querySelector('input[name=q8]:checked');
+                const q9=document.querySelector('input[name=q9]:checked');
+                const q10=document.querySelector('input[name=q10]:checked');
+
+                if(q1 && q1.value=='correct'){
+                    score++;
+                }
+                if(q2 && q2.value=='correct'){
+                    score++;
+                }
+                if(q3 && q3.value=='correct'){
+                    score++;
+                }
+                if(q4 && q4.value=='correct'){
+                     score++;
+                }
+                if(q5 && q5.value=='correct'){
+                    score++;
+                }
+                if(q6 && q6.value=='correct'){
+                    score++;
+                }
+                if(q7 && q7.value=='correct'){
+                    score++;
+                }
+                if(q8 && q8.value=='correct'){
+                    score++;
+                }
+                if(q9 && q9.value=='correct'){
+                    score++;
+                }
+                if(q10 && q10.value=='correct'){
+                    score++;
+                }
+                alert("your score"+score+"/"+totalquestion);
+            }
+        </script>
+    
+</body>
+</html>
+    
+    
+</body>
+</html>
